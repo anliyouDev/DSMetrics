@@ -1,65 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DSMetrics Boost | Transformez vos données en opportunités</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Découvrez la vision et l'histoire du fondateur de DSMetrics Boost, Daouda Sanogo, expert en analyse de données et conseil stratégique en Côte d'Ivoire.">
+    <title>DSMetrics Boost | Notre Fondateur - Daouda Sanogo</title>
+    <link rel="icon" href="img/gp.jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
     <link rel="stylesheet" href="fondateur.css">
 </head>
 <body>
+
+<!-- NAVBAR avec menu burger -->
 <nav>
   <a class="nav-logo" href="index.html">
     <div class="nav-logo-icon">D</div>
     <div class="nav-logo-text">DSMetrics<br><span>Boost</span></div>
   </a>
   <ul class="nav-links">
-    <li><a href="index.html">Services</a></li>
-    <li><a href="index.html">Pourquoi nous</a></li>
-    <li><a href="index.html">Formations</a></li>
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="index.html#why">Pourquoi nous</a></li>
+    <li><a href="index.html#formations">Formations</a></li>
     <li><a href="fondateur.html">FONDATEUR</a></li>
-    <li><a href="index.html" class="nav-cta">Consultation</a></li>
+    <li><a href="index.html#cta" class="nav-cta">Consultation</a></li>
   </ul>
-</nav><br><br><br><br><br><br>
+  <!-- Bouton menu burger pour mobile -->
+  <div class="mobile-menu-btn" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
 
+<!-- SECTION FONDATEUR -->
 <section class="fondateur">
     <div class="fdt">
         <div class="fdt-2">
-            <img src="img/sdo_droit.jpeg" alt="image du fondateur">
-           <p class="rt">
-    Une vision portée par l’ambition et l’innovation <br><br>
+            <img src="img/sdo_droit.jpeg" alt="Daouda Sanogo - Fondateur de DSMetrics Boost">
+            <div class="rt">
+                <h1>Une vision portée par l'ambition et l'innovation</h1>
+                
+                <p>Nous vivons dans une époque où les données influencent chaque décision stratégique, économique et sociale. Pourtant, de nombreuses organisations disposent d'informations précieuses sans toujours pouvoir les exploiter efficacement.</p>
 
-    Nous vivons dans une époque où les données influencent chaque décision stratégique, économique et sociale. Pourtant, de nombreuses organisations disposent d’informations précieuses sans toujours pouvoir les exploiter efficacement.
+                <p>Chez DSMetrics Boost, nous croyons que derrière chaque chiffre se cache une opportunité, derrière chaque tendance une stratégie et derrière chaque défi une solution.</p>
 
-    <br>
+                <p>Notre mission est d'accompagner les entreprises, les institutions, les chercheurs et les entrepreneurs dans leur quête de performance grâce à l'exploitation intelligente des données, à l'analyse stratégique et à l'innovation.</p>
 
-    Chez DSMetrics Boost, nous croyons que derrière chaque chiffre se cache une opportunité, derrière chaque tendance une stratégie et derrière chaque défi une solution.
+                <p>Nous ne nous contentons pas d'analyser les chiffres. Nous révélons leur potentiel.</p>
 
-    <br>
+                <p>Parce que les meilleures décisions naissent d'une compréhension approfondie des réalités, nous mettons notre expertise au service de ceux qui souhaitent transformer l'information en action et les défis en opportunités de croissance.</p>
 
-    Notre mission est d’accompagner les entreprises, les institutions, les chercheurs et les entrepreneurs dans leur quête de performance grâce à l’exploitation intelligente des données, à l’analyse stratégique et à l’innovation.
-
-    <br>
-
-    Nous ne nous contentons pas d’analyser les chiffres. Nous révélons leur potentiel.
-
-    <br>
-
-    Parce que les meilleures décisions naissent d’une compréhension approfondie des réalités, nous mettons notre expertise au service de ceux qui souhaitent transformer l’information en action et les défis en opportunités de croissance.
-
-    <br>
-
-    <strong>Daouda Sanogo</strong><br>
-    Fondateur & Directeur Général <br>
-    DSMetrics Boost
-</p>
+                <p class="signature">
+                    <strong>Daouda Sanogo</strong><br>
+                    Fondateur & Directeur Général<br>
+                    DSMetrics Boost
+                </p>
+            </div>
         </div>
     </div>
 </section>
-
-
-
-<br><br><br><br><br><br>
 
 <!-- FOOTER -->
 <footer>
@@ -67,11 +68,11 @@
     © 2026 <strong>DSMetrics Boost</strong> · Cabinet de formation, d'analyse de données et de conseil stratégique
   </div>
   <div class="footer-links">
-    <a href="#services">SERVICES</a>
-    <a href="#why">POURQUOI NOUS</a>
-    <a href="#formations">FORMATIONS</a>
+    <a href="index.html#services">SERVICES</a>
+    <a href="index.html#why">POURQUOI NOUS</a>
+    <a href="index.html#formations">FORMATIONS</a>
     <a href="fondateur.html">FONDATEUR</a>
-    <a href="#cta">CONSULTATION</a>
+    <a href="index.html#cta">CONSULTATION</a>
   </div>
   <div class="footer-socials">
     <a href="https://www.facebook.com/profile.php?id=61590610589190" class="social-btn" title="Facebook" target="_blank">f</a>
@@ -80,6 +81,53 @@
   </div>
 </footer>
 
-<script src="index.js"></script>
+<script>
+// Fonction pour le menu burger
+function toggleMenu() {
+    const navLinks = document.querySelector('.nav-links');
+    const menuBtn = document.querySelector('.mobile-menu-btn');
+    
+    if (navLinks && menuBtn) {
+        navLinks.classList.toggle('active');
+        menuBtn.classList.toggle('active');
+    }
+}
+
+// Fermer le menu quand on clique sur un lien
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        const navLinks = document.querySelector('.nav-links');
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        if (navLinks && menuBtn) {
+            navLinks.classList.remove('active');
+            menuBtn.classList.remove('active');
+        }
+    });
+});
+
+// Effet de révélation au scroll
+const reveals = document.querySelectorAll('.reveal, .fdt-2, .rt');
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+            setTimeout(() => entry.target.classList.add('visible'), i * 80);
+            observer.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.1 });
+
+reveals.forEach(el => observer.observe(el));
+
+// Smooth nav background
+const nav = document.querySelector('nav');
+window.addEventListener('scroll', () => {
+    if (nav) {
+        nav.style.background = window.scrollY > 50
+            ? 'rgba(13,27,75,0.99)'
+            : 'rgba(13,27,75,0.97)';
+    }
+});
+</script>
+
 </body>
 </html>
